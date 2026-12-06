@@ -1,0 +1,36 @@
+# Local data and trained artifacts (keep the directory placeholders).
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+output/*
+!output/.gitkeep
+!output/0[1-9]_*.png
+!output/1[0-3]_*.png
+!output/evaluation_metrics.csv
+!output/evaluation_metrics.json
+!output/lstm_training_history.csv
+!output/model_comparison.csv
+!output/prediction_examples.csv
+!output/rnn_training_history.csv
+
+# Python, notebook, and test caches.
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environments, secrets, and temporary files.
+.venv/
+venv/
+.env
+.env.*
+*.tmp
+*.temp
+*.log
+.DS_Store
+Thumbs.db

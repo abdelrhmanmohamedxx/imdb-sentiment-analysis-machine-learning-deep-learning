@@ -1,0 +1,125 @@
+{
+  "TF-IDF + Logistic Regression": {
+    "classification_report": {
+      "negative": {
+        "precision": 0.8861167002012073,
+        "recall": 0.8808,
+        "f1-score": 0.8834503510531595,
+        "support": 12500.0
+      },
+      "positive": {
+        "precision": 0.8815109343936381,
+        "recall": 0.8868,
+        "f1-score": 0.884147557328016,
+        "support": 12500.0
+      },
+      "accuracy": 0.8838,
+      "macro avg": {
+        "precision": 0.8838138172974227,
+        "recall": 0.8838,
+        "f1-score": 0.8837989541905877,
+        "support": 25000.0
+      },
+      "weighted avg": {
+        "precision": 0.8838138172974228,
+        "recall": 0.8838,
+        "f1-score": 0.8837989541905877,
+        "support": 25000.0
+      }
+    },
+    "confusion_matrix [[TN, FP], [FN, TP]]": [
+      [
+        11010,
+        1490
+      ],
+      [
+        1415,
+        11085
+      ]
+    ],
+    "training_seconds": 3.2157123780016263,
+    "trainable_parameters": 20001
+  },
+  "RNN": {
+    "classification_report": {
+      "negative": {
+        "precision": 0.7468527225845594,
+        "recall": 0.78784,
+        "f1-score": 0.7667990344934984,
+        "support": 12500.0
+      },
+      "positive": {
+        "precision": 0.7755205688166582,
+        "recall": 0.73296,
+        "f1-score": 0.753639878259439,
+        "support": 12500.0
+      },
+      "accuracy": 0.7604,
+      "macro avg": {
+        "precision": 0.7611866457006088,
+        "recall": 0.7604,
+        "f1-score": 0.7602194563764687,
+        "support": 25000.0
+      },
+      "weighted avg": {
+        "precision": 0.7611866457006088,
+        "recall": 0.7604,
+        "f1-score": 0.7602194563764686,
+        "support": 25000.0
+      }
+    },
+    "confusion_matrix [[TN, FP], [FN, TP]]": [
+      [
+        9848,
+        2652
+      ],
+      [
+        3338,
+        9162
+      ]
+    ],
+    "training_seconds": 17.577702904000034,
+    "trainable_parameters": 2593153
+  },
+  "LSTM": {
+    "classification_report": {
+      "negative": {
+        "precision": 0.833497761250664,
+        "recall": 0.87864,
+        "f1-score": 0.8554737703002687,
+        "support": 12500.0
+      },
+      "positive": {
+        "precision": 0.8716907722236319,
+        "recall": 0.82448,
+        "f1-score": 0.8474283599884883,
+        "support": 12500.0
+      },
+      "accuracy": 0.85156,
+      "macro avg": {
+        "precision": 0.852594266737148,
+        "recall": 0.85156,
+        "f1-score": 0.8514510651443785,
+        "support": 25000.0
+      },
+      "weighted avg": {
+        "precision": 0.852594266737148,
+        "recall": 0.85156,
+        "f1-score": 0.8514510651443785,
+        "support": 25000.0
+      }
+    },
+    "confusion_matrix [[TN, FP], [FN, TP]]": [
+      [
+        10983,
+        1517
+      ],
+      [
+        2194,
+        10306
+      ]
+    ],
+    "training_seconds": 21.415663759999006,
+    "trainable_parameters": 2692225
+  }
+}

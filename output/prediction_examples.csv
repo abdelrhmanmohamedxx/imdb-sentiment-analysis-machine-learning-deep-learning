@@ -1,0 +1,11 @@
+Category,Review,LR prediction,LR P(positive),RNN prediction,RNN P(positive),LSTM prediction,LSTM P(positive)
+Clearly positive,This movie was absolutely wonderful. The acting was brilliant and the story was moving. I loved every minute of it!,positive,0.9693,positive,0.9324,positive,0.9944
+Clearly positive,One of the best films I have ever seen. A true masterpiece with a perfect cast.,positive,0.9953,positive,0.9389,positive,0.9876
+Clearly negative,"This was the worst movie I have ever seen. Terrible acting, boring plot, a complete waste of time.",negative,0.0001,negative,0.0481,negative,0.0069
+Clearly negative,Awful film. The dialogue was stupid and the ending made no sense at all.,negative,0.0057,negative,0.1231,negative,0.0661
+Negation,This movie was not good at all.,negative,0.2031,negative,0.175,positive,0.5523
+Negation,I did not hate this film. It was actually not bad.,negative,0.0255,negative,0.0424,negative,0.0337
+Negation,The film is not boring and the actors never disappoint.,negative,0.1193,negative,0.348,negative,0.2677
+Mixed,"The visuals were stunning, but the story was weak and the characters were forgettable.",negative,0.1891,negative,0.1213,negative,0.0719
+Mixed,"It started slowly and I almost gave up, but the last hour was fantastic.",positive,0.7794,negative,0.2131,positive,0.5788
+Ambiguous,"Well, it was a movie. Some people might like it.",positive,0.7178,positive,0.6965,positive,0.8884
